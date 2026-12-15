@@ -59,14 +59,6 @@ ashish = {
 
 </div>
 
-## 🔥 Featured Projects
 
-<!-- EDIT: replace with your actual repository names -->
-<div align="center">
-
-[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=ashishmjoshi&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ashishmjoshi/REPO_NAME_1)
-[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=ashishmjoshi&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/ashishmjoshi/REPO_NAME_2)
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />

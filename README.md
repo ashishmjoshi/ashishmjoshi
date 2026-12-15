@@ -51,12 +51,4 @@ ashish = {
 
 </div>
 
-## 🏆 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishmjoshi&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%" />
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
